@@ -60,6 +60,7 @@ if __name__ == "__main__":
 
  - **因 `nonebot2.0.0b1` 的 `adapter` 相关 `api` 存在变化，因此该 `adapter` 很可能不兼容早于 `nonebot2.0.0b1` 的版本号。**
  - **`nonebot_adapter_mirai2` 使用的是正向 ws, 因此需要用户首先启动 `mirai` 并已登录 `bot` 账号, 然后再启动 `nonebot2`**
+ - **如果想 `Pull requests` 请往 `dev` 分支中提交 `pr`，我将在后续更新时合并到 `main` 中**
 
 ## `mirai` 侧 `ws` 配置范例
 
@@ -77,3 +78,4 @@ adapterSettings:
     port: 5700 # 该端口务必不要和 nonebot2 相冲突, 因为 nonebot2 会默认监听 8080 端口。
                # 如果 mirai 侧也监听 8080 端口则会导致其中一方的 web 服务启动失败
 ```
+
