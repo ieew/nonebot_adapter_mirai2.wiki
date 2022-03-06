@@ -24,7 +24,7 @@ nb adapter install mirai2  # 仅在上一条指令创建 bot 时没有选中 mir
 ```
 ENVIRONMENT=dev
 VERIFY_KEY=QDTTEGYGfOGBVcX  # MiraiApiHttp2 配置文件里的 token
-driver=nonebot.drivers.fastapi+nonebot.drivers.websockets  # nonebot_adapter_mirai2 需要使用 websockets 驱动所以需要加该行
+driver=~fastapi+~websockets  # nonebot_adapter_mirai2 需要使用 websockets 驱动所以需要加该行
 
 MIRAI_HOST=127.0.0.1  # MiraiApiHttp2 的 ip
 MIRAI_PORT=5700  # MiraiApiHttp2 的端口
