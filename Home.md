@@ -28,7 +28,7 @@ driver=~fastapi+~websockets  # nonebot_adapter_mirai2 需要使用 websockets �
 
 MIRAI_HOST=127.0.0.1  # MiraiApiHttp2 的 ip
 MIRAI_PORT=5700  # MiraiApiHttp2 的端口
-SUPERUSERS=["1234567890"]  # Mirai 上已经登录的 qq 号
+MIRAI_QQ=["1234567890"]  # Mirai 上已经登录的 qq 号
 ```
 
 ## 使用
