@@ -65,6 +65,8 @@ if __name__ == "__main__":
 
 ## `mirai` 侧 `ws` 配置范例
 
+**该配置位于 `mirai` 目录中的 `config/net.mamoe.mirai-api-http/ setting.yml`(前提是你已经给 `mirai` 安装了`MiraiApiHttp2` 插件并且启动过一次)**
+
 ```yaml
 adapters: 
   - ws
