@@ -59,9 +59,10 @@ if __name__ == "__main__":
 
 ## 注意
 
- - **因 `nonebot2.0.0b1` 的 `adapter` 相关 `api` 存在变化，因此该 `adapter` 很可能不兼容早于 `nonebot2.0.0b1` 的版本号。**
- - **`nonebot_adapter_mirai2` 使用的是正向 ws, 因此需要用户首先启动 `mirai` 并已登录 `bot` 账号, 然后再启动 `nonebot2`**
- - **如果想 `Pull requests` 请往 `dev` 分支中提交 `pr`，我将在后续更新时合并到 `main` 中**
+ - 因 `nonebot2.0.0b1` 的 `adapter` 相关 `api` 存在变化，因此该 `adapter` 很可能不兼容早于 `nonebot2.0.0b1` 的版本号。
+ - `nonebot_adapter_mirai2` 使用的是正向 ws, 因此需要用户首先启动 `mirai` 并已登录 `bot` 账号, 然后再启动 `nonebot2`
+ - 如果想 `Pull requests` 请往 `dev` 分支中提交 `pr`，我将在后续更新时合并到 `main` 中
+ - 当你想 **直接** 调用 `mah` 的 `api` 时，需要使用 **小驼峰** 法 **显式** 声明每个参数的参数名，才能正常调用
 
 ## `mirai` 侧 `ws` 配置范例
 
